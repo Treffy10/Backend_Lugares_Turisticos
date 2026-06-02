@@ -1,0 +1,1 @@
+"""Capa Infrastructure - Implementaciones concretas."""
